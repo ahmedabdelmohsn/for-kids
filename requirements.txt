@@ -1,0 +1,7 @@
+streamlit
+youtube-transcript-api
+gTTS
+python-pptx
+moviepy
+google-generativeai
+pillow
